@@ -1,3 +1,5 @@
 # Interview Meeting Genie Releases
 
-Windows installer and update metadata (latest.yml, blockmap) for Interview Meeting Genie. No source code lives here.
+This repository has no downloads. Do not publish a release here.
+
+Get the Windows installer at https://interviewmeetinggenie.com/download
